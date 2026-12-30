@@ -1,0 +1,6 @@
+JUEGO 1968 - VERSION FINAL v8 (paquete completo, reemplaza TODAS las versiones anteriores)
+
+1) Descarga las 14 partes (Parte1_de_14 ... Parte14_de_14).
+2) Crea UNA carpeta nueva y descomprime TODAS las partes dentro de la misma carpeta (combinar/fusionar si pregunta).
+3) Abre Movimiento_Estudiantil_1968_JUEGO.html con Chrome. Deben quedar junto a el las carpetas "videos" y "models".
+4) Puedes borrar las versiones viejas (v7, parches v7a/v7b, v7c, v7d, v7e, v7f, v7g).

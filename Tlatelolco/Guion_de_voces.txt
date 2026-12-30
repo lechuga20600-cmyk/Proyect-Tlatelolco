@@ -1,0 +1,287 @@
+GUION DE VOCES - Movimiento 1968
+D = Diego, C = Carmen, N = narración, P = pensamiento de Carmen
+(entre corchetes: condición en que aparece la línea)
+
+== A1 ==
+   -- video L01 --
+D: ¡Oye! ¿Estás bien? ¿Te pegaron?
+C: Me duele todo. Pero sí, estoy bien.
+D: ¿Esa es una cámara? ¿Alcanzaste a tomar algo?
+C: Una foto. No sé ni de qué.
+D: Los granaderos nos pegaron a todos. Mañana dirán que empezamos nosotros.
+D: Si salió algo, esa foto es la única prueba.
+[v.nombre] C: Soy Carmen. Gracias por sacarme de ahí.
+[!v.nombre] C: Gracias por sacarme de ahí.
+[v.nombre] D: Diego. Ahorita no, ya vienen. Ve a tu casa.
+[!v.nombre] D: Ya vienen. Ve a tu casa.
+   -- video L02 --
+P: La cámara era de mi papá. Dieciocho exposiciones por rollo.
+P: Esta noche gasté una en un desconocido que se atravesó.
+P: No sé si salió, ni cómo se llama. Sólo sé que me sacó de ahí.
+N: Papá: Se oye que hubo golpes en la calle, hija.
+N: Papá: La cámara no es para esconderte detrás. Es para obligarte a mirar.
+   -- video L03 --
+D: (a un compañero) La muchacha de la cámara. Dicen que estudia aquí.
+D: Hace dos días la saqué de una golpiza y ni sé su nombre.
+P: Es el chico del callejón. ¿Me estaba esperando?
+D: ¡Oye! Tú. La de la cámara.
+   -- video L04 --
+C: ¿Me estabas buscando?
+D: Desde antier. Soy Diego. Necesito esa foto.
+C: Carmen. Yo no sé si salió algo.
+D: Entonces la revelamos juntos. Hay una junta de todas las escuelas.
+D: No vas a gritar nada. Nada más mira.
+C: Yo miro.
+
+== A2 ==
+   -- video P02 --
+D: ¿Ya salió? ¿Ya se ve algo?
+C: Espera. Si te mueves, se arruina.
+C: Mira. Ahí está.
+D: Esos son los granaderos. Se ven clarito. Y esto... ¿es mi mano?
+C: Tapaste el lente justo cuando disparé.
+D: Entonces es la foto más famosa de mi mano.
+C: No es chistoso. Ahí se ve cómo le pegan a un muchacho.
+D: Por eso la necesito. Pero es tuya. Tú decides qué hacer con ella.
+P: Nadie me había preguntado qué quería hacer con una foto mía.
+   -- video P03 --
+D: Compañeros, el 22 nos pegaron por jugar fútbol.
+D: Si esto hacen por una riña de estudiantes, ¿qué harán si pedimos algo?
+P: Habla como si el miedo no existiera.
+N: ¡Justicia! ¡Justicia!
+P: Yo sólo traigo una cámara. Pero eso también es algo.
+D: ¿Y? ¿Viste? Así se hace.
+   -- video P04 --
+N: Lupe: Más rápido, que el mimeógrafo se enfría.
+C: ¿Cuántos volantes son?
+N: Lupe: Cinco mil. Para mañana.
+D: Lupe no duerme. Creo que es un mueble de la escuela.
+N: Lupe: Y tú escribes más de lo que doblas, Diego.
+C: ¿Los escribes tú?
+D: Alguien tiene que decir las cosas.
+C: Pásame el montón. Yo doblo.
+P: Doblar papeles no es valentía. Pero eso sí sé hacerlo.
+   -- video P05 --
+C: ¿Siempre llegas tarde a todo?
+D: Siempre llego a tiempo a lo importante.
+C: ¿Y qué es lo importante?
+D: Esto. La puerta de tu escuela.
+D: ¡Corre, Carmen!
+C: ¡Se están llevando la escuela!
+   -- video P05b --
+C: Era la puerta. Tenía cuatrocientos años.
+D: Hijos de... perdón. No sabía que llegarían tan lejos.
+C: Yo estudio aquí. Y tú, ¿para qué viniste?
+D: Porque aquí nos quieren callar. Y yo no sé estarme callado.
+C: ¿Y ahora qué hacemos?
+
+== A3 ==
+   -- video P06 --
+D: ¿Dónde vives?
+C: En una vecindad, por Donceles. ¿Y tú?
+D: Por Zacatenco. Dos camiones y un tranvía.
+C: ¿Y te regresas de noche?
+D: Mi mamá piensa que estudio.
+C: Y estudias.
+D: También.
+C: Aquí me quedo. Gracias por acompañarme.
+D: Mañana hay marcha. La del rector.
+C: Ahí estaré. Con la cámara.
+   -- video P07 --
+D: ¿Tienes frío?
+C: Tengo miedo. Es distinto.
+D: ¿De qué?
+C: De que no pase nada. Y de que pase.
+D: Quédate cerca. Aquí nadie se pierde.
+N: ¡Libertad a los presos políticos!
+P: Nadie me va a creer que éramos tantos.
+   -- video P20 --
+N: Rosa: ¿Y el del Poli? Ya me contaron que lo traes de escolta.
+C: No lo traigo. Camina conmigo. Es distinto.
+N: Rosa: Tu mamá no sabe, ¿verdad?
+C: Mi mamá sabe que voy a la prepa.
+N: Rosa: Antes tomabas fotos de flores.
+C: Y me siguen gustando. Pero hay cosas más urgentes.
+N: Rosa: Cuídate, ¿sí?
+   -- video P21 --
+N: Beto: ¿Y la de la cámara? Ya te vi, ya te vi.
+D: Es quien va a poner las pruebas, Beto. Compórtate.
+N: Beto: Tú nunca habías llevado a nadie a las asambleas.
+D: Nunca había conocido a nadie que sólo mirara.
+N: Beto: ¿Y eso qué tiene de especial?
+D: Que mirar también cuesta, ¿sabes?
+   -- video P08 --
+N: Mamá: Siéntese, joven. ¿Del Poli?
+D: Del Poli, señora. Vocacional 5.
+N: Mamá: Mi hija vuelve tarde. Eso me preocupa.
+D: A mí también, señora. Por eso la acompaño.
+N: Mamá: Hmm. Coma.
+C: Mamá, él es de los buenos.
+   -- video P09 --
+N: Mamá de Diego: Con esa cara de hambre no se va a la calle.
+D: Mamá, ella es Carmen. Es de la UNAM.
+N: Mamá de Diego: Qué bueno. Que alguien en esta casa estudie derecho.
+D: Ingeniería, mamá.
+N: Mamá de Diego: Eso. Mi hijo, ingeniero y revolucionario. Mejor lo primero.
+C: Señora, su hijo es más listo de lo que aparenta.
+D: ¿Cómo que «aparenta»?
+   -- video L05 --
+D: ¿Así? ¿Más serio?
+C: Quédate como estás. La luz se va.
+D: Enséñame cómo se ve por ahí.
+C: Mira por aquí. Cierra un ojo. No, el otro.
+D: Todo se ve más chiquito.
+C: Todo se ve como es. Un pedacito.
+   -- video P10 --
+D: Mira. Del Museo hasta aquí. Más de cien mil.
+C: Nunca había visto tanta gente caminando para el mismo lado.
+D: ¿Ves? Ya no estás mirando. Estás adentro.
+P: Hoy gasté casi un rollo entero.
+   -- video L06 --
+D: El miedo es para los que tienen algo que perder.
+C: ¿Y tú qué tienes?
+D: Hasta hace poco, nada.
+C: Baila conmigo. Nadie nos ve.
+   -- video P22 --
+D: Hay que publicar la del policía. Ya.
+C: Si la publicamos, me reconocen. Y mi papá trabaja para el gobierno.
+D: ¿Entonces para qué sirve la foto?
+C: Para que exista. Para que no se pierda.
+D: Eso no es suficiente.
+C: Para mí sí. Por ahora.
+D: ...Está bien. Tú mandas con la cámara.
+P: Nunca había discutido con alguien sin que se enojara de verdad.
+   -- video P11 --
+C: ¿Seguro que no nos ven?
+D: Nadie mira la pared hasta que dice algo.
+C: Apúrate.
+D: Ya casi.
+D: ¡Luces! ¡Carmen, corre!
+C: ¡Se te cayó el bote!
+
+== A4 ==
+   -- video P12 --
+D: Mañana, el Zócalo. Hay que estar al frente.
+C: ¿Y si pasa algo?
+D: No va a pasar nada. Son miles.
+C: Tú dices eso de todo.
+D: Porque casi siempre es cierto.
+N: Lupe: Llévense pañuelos. Por si hay gas.
+   -- video L07 --
+D: ¡Mira! ¡Pusieron la bandera rojinegra en el asta!
+C: ¡Están tocando las campanas de la Catedral!
+D: ¡Vienen los tanques! ¡Corre, Carmen!
+D: ¡Carmen! ¡No, no, no! ¡Carmen!
+D: Aquí estoy. Aquí estoy. Mírame.
+
+== A5 ==
+   -- video L08 --
+D: Yo te llevé al frente. Fue mi culpa.
+C: Pasa. Siéntate. No te quedes en la puerta.
+D: Cuando te vi en el piso, no pude ni hablar.
+C: Me caí, me pisaron y el rollo se salvó. Eso significa algo.
+P: No voy a dejar de ir. Voy a ir mejor.
+   -- video P13 --
+D: Carmen, espérame.
+C: Voy adelante. Alguien tiene que ir.
+D: Hace una semana te caíste.
+C: Por eso. Ya sé dónde no pararme.
+D: ...Yo te sigo.
+P: Era raro verlo caminar detrás de mí.
+   -- video P14 --
+D: ¿Ves el paraguas del museo? Dicen que sostiene el cielo.
+C: Hoy nadie va a gritar.
+D: Hoy se van a oír mejor.
+P: Cien mil personas y no se oye ni un paso.
+D: ¿Me dejas caminar contigo?
+C: Siempre.
+
+== A6 ==
+   -- video P15 --
+N: Radio: El ejército ha tomado Ciudad Universitaria.
+D: ¡Vámonos, Carmen! ¡Ya!
+C: ¡Suéltame! Hay que ver qué hacen.
+D: Ya los vimos. Ya sabemos.
+C: No. Mi cámara todavía no ha visto.
+D: Carmen...
+   -- video L09 --
+D: No quiero que vayas. No quiero perderte.
+C: Ya no es por ti, Diego. Es por todos.
+D: Te va a pasar algo y va a ser por mi culpa.
+C: Tú me enseñaste dónde pararme.
+P: Ahora el que tiene miedo eres tú.
+   -- video P16 --
+P: Nueve días sin su voz en la escalera.
+P: Estoy mejor entre la gente que en el silencio de mi cuarto.
+P: Pero lo extraño. Y no se lo he dicho.
+   -- video P17 --
+D: Arreglé la correa de tu cámara.
+C: ¿Tú?
+D: Con una aguja de mi mamá. Se me chuecó.
+C: Se nota.
+D: Escribí tu nombre por dentro. Por si algún día se pierde.
+C: ¿Y si me pierdo yo?
+D: Entonces voy yo. Y le pido perdón a quien haga falta.
+
+== A7 ==
+   -- video L10 --
+D: Mañana vas a ir.
+C: Voy. Y tú también, si quieres.
+D: Pensé que yo era el valiente.
+C: Lo eres. Yo sólo aprendí de ti.
+D: Quiero verte cuando ya no tengamos que correr.
+   -- video P18 --
+C: ¿Dormiste?
+D: No.
+C: Yo tampoco.
+D: ¿Vas a ir?
+C: Voy.
+D: ...
+C: No hace falta que digas nada.
+
+== A8 ==
+   -- video L11 --
+[v.junto] D: Están por todas partes. ¿Seguro?
+[v.junto] C: Seguro. Quédate junto a mí.
+[v.junto] D: No te suelto.
+   -- video P19 --
+[!v.junto] P: Cuatro y media. Hay más gente de la que pensé.
+[!v.junto] P: Si pasa algo, ya sé qué hacer: encuadrar.
+   -- video M36 --
+   -- video C3 --
+
+== E_A ==
+   -- video P23 --
+D: Carmen. Carmen, mírame.
+C: No me sueltes.
+D: No te suelto. No te suelto.
+D: Vamos a salir. Vamos a revelar el rollo. Vamos a ver la Olimpiada desde tu azotea.
+C: Dieciocho exposiciones, Diego. Cada una me costó.
+D: Lo sé.
+[v.ult===2] C: Alcancé a tomar la última. Ojalá salga.
+[v.ult!==2] C: Todavía quedan fotos.
+D: Quédate. Quédate.
+C: Tú mira por los dos.
+
+== E_B ==
+   -- video P23 --
+D: Carmen, mírame. Aquí estoy.
+C: Diego...
+D: Perdóname. Te dije que no te soltaba.
+D: Yo miro por los dos. Yo miro por los dos.
+
+== E_C ==
+   -- video P24 --
+D: ¡Carmen!
+D: Aguanta, aguanta, ya estoy aquí.
+C: Qué bueno que llegaste.
+D: Te dije que no fueras. Y fuiste. Y yo no estuve.
+
+== EPI ==
+   -- video M28 --
+[v.junto] D: Me soltaron a los pocos días. Lo primero que hice fue ir a su azotea.
+[!v.junto] D: Recorrí hospitales con su foto. Hasta que alguien me dio una bolsa con una cámara.
+D: No vi nada. Me quedé en su azotea con la radio.
+[v.fotos.indexOf('F16')>=0] D: En el último cuadro estoy yo, de espaldas, en la ventana. Nunca supe que me tomó esa.
+[v.fotos.indexOf('F16')<0] D: El último cuadro está en blanco. Ella nunca lo usó.
+[v.vinc>=10] D: Fue la mejor persona que me tocó conocer.
